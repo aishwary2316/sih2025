@@ -1,0 +1,891 @@
+.govtdataintegrationhub-container1 {
+  width: 100%;
+  display: flex;
+  overflow: auto;
+  min-height: 100vh;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-govtdataintegrationhub {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.govtdataintegrationhub-depth0-frame0 {
+  display: flex;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+  background-color: rgba(17, 28, 33, 1);
+}
+ 
+.govtdataintegrationhub-depth1-frame0 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-depth2-frame0 {
+  display: flex;
+  padding: 12px 40px;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+  border-color: rgba(229, 232, 234, 1);
+  border-style: solid;
+  border-width: 0 0 1px;
+  justify-content: space-between;
+}
+ 
+.govtdataintegrationhub-depth3-frame01 {
+  gap: 16px;
+  display: flex;
+  align-items: center;
+}
+ 
+.govtdataintegrationhub-depth4-frame01 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-depth5-frame01 {
+  width: 16px;
+  height: 16px;
+  flex-grow: 1;
+}
+ 
+.govtdataintegrationhub-depth4-frame11 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text10 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 18px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 23px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth3-frame1 {
+  gap: 32px;
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  justify-content: flex-end;
+}
+ 
+.govtdataintegrationhub-depth4-frame02 {
+  gap: 36px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+ 
+.govtdataintegrationhub-depth5-frame02 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text11 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth5-frame1 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text12 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth5-frame2 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text13 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth5-frame3 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text14 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth4-frame12 {
+  gap: 8px;
+  height: 40px;
+  display: flex;
+  padding: 0 10px;
+  overflow: hidden;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 8px;
+  justify-content: center;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.govtdataintegrationhub-depth5-frame03 {
+  width: 20px;
+  display: flex;
+  flex-grow: 1;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-depth6-frame01 {
+  width: 20px;
+  height: 20px;
+  flex-grow: 1;
+  align-self: stretch;
+}
+ 
+.govtdataintegrationhub-depth4-frame21 {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 20px;
+  background-size: cover;
+  background-image: url("/tq_2anrdr7yrj-bt5v-200h.png");
+}
+ 
+.govtdataintegrationhub-depth2-frame1 {
+  display: flex;
+  padding: 20px 160px;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  justify-content: center;
+}
+ 
+.govtdataintegrationhub-depth3-frame02 {
+  width: 960px;
+  display: flex;
+  overflow: hidden;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-depth4-frame03 {
+  gap: 12px;
+  display: flex;
+  padding: 16px;
+  flex-wrap: wrap;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  justify-content: space-between;
+}
+ 
+.govtdataintegrationhub-depth5-frame04 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text15 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 32px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 40px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth4-frame13 {
+  display: flex;
+  padding: 0 0 12px;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-depth5-frame05 {
+  gap: 32px;
+  display: flex;
+  padding: 0 16px;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(51, 84, 102, 1);
+  border-style: solid;
+  border-width: 0 0 1px;
+}
+ 
+.govtdataintegrationhub-depth6-frame02 {
+  display: flex;
+  padding: 16px 0 13px;
+  align-items: center;
+  border-color: rgba(229, 232, 234, 1);
+  border-style: solid;
+  border-width: 0 0 3px;
+  flex-direction: column;
+  justify-content: center;
+}
+ 
+.govtdataintegrationhub-depth7-frame01 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text16 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth6-frame11 {
+  display: flex;
+  padding: 16px 0 13px;
+  align-items: center;
+  border-color: rgba(229, 232, 234, 1);
+  border-style: solid;
+  border-width: 0 0 3px;
+  flex-direction: column;
+  justify-content: center;
+}
+ 
+.govtdataintegrationhub-depth7-frame02 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text17 {
+  color: rgba(145, 183, 201, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth6-frame21 {
+  display: flex;
+  padding: 16px 0 13px;
+  align-items: center;
+  border-color: rgba(229, 232, 234, 1);
+  border-style: solid;
+  border-width: 0 0 3px;
+  flex-direction: column;
+  justify-content: center;
+}
+ 
+.govtdataintegrationhub-depth7-frame03 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text18 {
+  color: rgba(145, 183, 201, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth4-frame22 {
+  display: flex;
+  padding: 16px 16px 8px;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text19 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 18px;
+  align-self: stretch;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 23px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth4-frame3 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-depth5-frame06 {
+  display: flex;
+  padding: 12px 16px;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-depth6-frame03 {
+  width: 928px;
+  height: 320px;
+  display: flex;
+  padding: 32px 32px 24px;
+  overflow: hidden;
+  position: relative;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  border-radius: 8px;
+  background-size: cover;
+  justify-content: space-between;
+  background-image: url("/tq_s9hbobjnb--s1sg-400h.png");
+}
+ 
+.govtdataintegrationhub-depth7-frame04 {
+  top: 314px;
+  left: 208px;
+  width: 864px;
+  display: flex;
+  position: absolute;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-depth8-frame01 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  border-radius: 8px;
+}
+ 
+.govtdataintegrationhub-depth9-frame01 {
+  display: flex;
+  padding: 0 0 0 16px;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 8px 0 0 8px;
+  justify-content: center;
+  background-color: rgba(25, 43, 51, 1);
+}
+ 
+.govtdataintegrationhub-depth9-frame11 {
+  display: flex;
+  padding: 8px 16px 8px 8px;
+  overflow: hidden;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 0 8px 8px 0;
+  background-color: rgba(25, 43, 51, 1);
+}
+ 
+.govtdataintegrationhub-text20 {
+  color: rgba(145, 183, 201, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 400;
+  line-height: 24px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth7-frame11 {
+  gap: 12px;
+  top: 444px;
+  left: 208px;
+  width: 864px;
+  display: flex;
+  position: absolute;
+  flex-grow: 1;
+  align-items: flex-end;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-depth8-frame02 {
+  gap: 2px;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-depth9-frame02 {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.10000000149011612) ;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 8px 8px 0 0;
+  justify-content: center;
+  background-color: rgba(25, 43, 51, 1);
+}
+ 
+.govtdataintegrationhub-depth10-frame01 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-depth9-frame12 {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.10000000149011612) ;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 0 0 8px 8px;
+  justify-content: center;
+  background-color: rgba(25, 43, 51, 1);
+}
+ 
+.govtdataintegrationhub-depth10-frame02 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-depth8-frame11 {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.10000000149011612) ;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 8px;
+  justify-content: center;
+  background-color: rgba(25, 43, 51, 1);
+}
+ 
+.govtdataintegrationhub-depth9-frame03 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-depth4-frame4 {
+  display: flex;
+  padding: 16px 16px 8px;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text21 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 18px;
+  align-self: stretch;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 23px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth4-frame5 {
+  gap: 16px;
+  display: flex;
+  padding: 24px 16px;
+  flex-wrap: wrap;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.govtdataintegrationhub-depth5-frame07 {
+  gap: 8px;
+  width: 928px;
+  display: flex;
+  padding: 24px;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(51, 84, 102, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 8px;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-depth6-frame04 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text22 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 16px;
+  align-self: stretch;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 24px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth6-frame12 {
+  display: flex;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text23 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 32px;
+  align-self: stretch;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 40px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth6-frame22 {
+  gap: 4px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.govtdataintegrationhub-depth7-frame05 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text24 {
+  color: rgba(145, 183, 201, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 400;
+  line-height: 24px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth7-frame12 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text25 {
+  color: rgba(10, 216, 86, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 24px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth6-frame3 {
+  gap: 32px;
+  display: flex;
+  padding: 16px 0;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-depth7-frame06 {
+  width: 878px;
+  height: 148px;
+  align-self: stretch;
+}
+ 
+.govtdataintegrationhub-depth7-frame13 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  justify-content: space-between;
+}
+ 
+.govtdataintegrationhub-depth8-frame03 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text26 {
+  color: rgba(145, 183, 201, 1);
+  height: auto;
+  font-size: 13px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 20px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth8-frame12 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text27 {
+  color: rgba(145, 183, 201, 1);
+  height: auto;
+  font-size: 13px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 20px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth8-frame2 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text28 {
+  color: rgba(145, 183, 201, 1);
+  height: auto;
+  font-size: 13px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 20px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth8-frame3 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text29 {
+  color: rgba(145, 183, 201, 1);
+  height: auto;
+  font-size: 13px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 20px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth8-frame4 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text30 {
+  color: rgba(145, 183, 201, 1);
+  height: auto;
+  font-size: 13px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 20px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth8-frame5 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text31 {
+  color: rgba(145, 183, 201, 1);
+  height: auto;
+  font-size: 13px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 20px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-depth8-frame6 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.govtdataintegrationhub-text32 {
+  color: rgba(145, 183, 201, 1);
+  height: auto;
+  font-size: 13px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 20px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.govtdataintegrationhub-link {
+  display: contents;
+}
+ 
+.govtdataintegrationhub-container2 {
+  right: 50px;
+  border: 1px solid #ffffff5c;
+  bottom: 30px;
+  display: flex;
+  z-index: 22;
+  position: fixed;
+  box-shadow: 5px 5px 10px 0px rgba(31, 31, 31, 0.4);
+  min-height: auto;
+  align-items: center;
+  padding-top: 8px;
+  padding-left: 12px;
+  border-radius: 8px;
+  padding-right: 12px;
+  padding-bottom: 8px;
+  backdrop-filter: blur(6px);
+  background-color: rgba(41, 41, 41, 0.41);
+}
+ 
+.govtdataintegrationhub-icon1 {
+  width: 24px;
+  margin-right: 4px;
+}
+ 
+.govtdataintegrationhub-text33 {
+  color: white;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+}

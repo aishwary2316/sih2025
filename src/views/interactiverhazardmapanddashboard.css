@@ -1,0 +1,2129 @@
+.interactivrhazardmapanddashboard-container1 {
+  width: 100%;
+  display: flex;
+  overflow: auto;
+  min-height: 100vh;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-interactivrhazardmapanddashboard {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth0-frame0 {
+  display: flex;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+  background-color: rgba(17, 28, 33, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth1-frame0 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth2-frame0 {
+  display: flex;
+  padding: 12px 40px;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+  border-color: rgba(229, 232, 234, 1);
+  border-style: solid;
+  border-width: 0 0 1px;
+  justify-content: space-between;
+}
+ 
+.interactivrhazardmapanddashboard-depth3-frame01 {
+  gap: 32px;
+  display: flex;
+  align-items: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth4-frame01 {
+  gap: 16px;
+  display: flex;
+  align-items: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame010 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame010 {
+  width: 16px;
+  height: 16px;
+  flex-grow: 1;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame11 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text10 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 18px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 23px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth4-frame11 {
+  gap: 36px;
+  display: flex;
+  align-items: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame011 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text11 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame12 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text12 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame21 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text13 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame3 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text14 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth3-frame11 {
+  gap: 32px;
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  justify-content: flex-end;
+}
+ 
+.interactivrhazardmapanddashboard-depth4-frame02 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame012 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  border-radius: 8px;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame011 {
+  display: flex;
+  padding: 0 0 0 16px;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 8px 0 0 8px;
+  justify-content: center;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth7-frame01 {
+  width: 24px;
+  height: 24px;
+  flex-grow: 1;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame11 {
+  display: flex;
+  padding: 8px 16px 8px 8px;
+  overflow: hidden;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 0 8px 8px 0;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-text15 {
+  color: rgba(145, 183, 201, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 400;
+  line-height: 24px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth4-frame12 {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 20px;
+  background-size: cover;
+  background-image: url("/tq_7tr5yl3zcr-8f2-200h.png");
+}
+ 
+.interactivrhazardmapanddashboard-depth2-frame1 {
+  gap: 4px;
+  display: flex;
+  padding: 20px 24px;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth3-frame02 {
+  width: 320px;
+  display: flex;
+  overflow: hidden;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth4-frame03 {
+  display: flex;
+  padding: 20px 16px 12px;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text16 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 22px;
+  align-self: stretch;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 28px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth4-frame13 {
+  gap: 12px;
+  display: flex;
+  padding: 12px 16px 12px 12px;
+  flex-wrap: wrap;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame013 {
+  gap: 8px;
+  height: 32px;
+  display: flex;
+  padding: 0 16px;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 8px;
+  justify-content: center;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame012 {
+  width: 76px;
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text17 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  align-self: stretch;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame13 {
+  gap: 8px;
+  height: 32px;
+  display: flex;
+  padding: 0 16px;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 8px;
+  justify-content: center;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame013 {
+  width: 76px;
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text18 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  align-self: stretch;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame22 {
+  gap: 8px;
+  height: 32px;
+  display: flex;
+  padding: 0 16px;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 8px;
+  justify-content: center;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame014 {
+  width: 37px;
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text19 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  align-self: stretch;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth4-frame21 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame014 {
+  gap: 12px;
+  display: flex;
+  padding: 16px;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: space-between;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame015 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text20 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 16px;
+  align-self: stretch;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 24px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame12 {
+  display: flex;
+  padding: 6px 0 0;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.interactivrhazardmapanddashboard-depth7-frame02 {
+  height: 4px;
+  display: flex;
+  padding: 0 43px 0 173px;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 2px;
+  background-color: rgba(51, 84, 102, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame11 {
+  width: 72px;
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 2px;
+  flex-direction: column;
+  background-color: rgba(17, 147, 211, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth4-frame3 {
+  gap: 24px;
+  display: flex;
+  padding: 16px;
+  flex-wrap: wrap;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame015 {
+  gap: 2px;
+  width: 288px;
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame016 {
+  display: flex;
+  padding: 4px;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+  justify-content: space-between;
+}
+ 
+.interactivrhazardmapanddashboard-depth7-frame03 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame010 {
+  height: 40px;
+  display: flex;
+  flex-grow: 1;
+  align-items: center;
+  flex-shrink: 0;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame010 {
+  width: 18px;
+  height: 18px;
+}
+ 
+.interactivrhazardmapanddashboard-depth7-frame11 {
+  width: 200px;
+  display: flex;
+  flex-grow: 1;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text21 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 16px;
+  align-self: stretch;
+  font-style: Bold;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 20px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth7-frame21 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame011 {
+  height: 40px;
+  display: flex;
+  flex-grow: 1;
+  align-items: center;
+  flex-shrink: 0;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame011 {
+  width: 18px;
+  height: 18px;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame13 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth7-frame04 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame012 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  padding: 0 0 2px;
+  align-items: center;
+  flex-shrink: 0;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame12 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  padding: 0 0 2px;
+  align-items: center;
+  flex-shrink: 0;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame21 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  padding: 0 0 2px;
+  align-items: center;
+  flex-shrink: 0;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame31 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  padding: 0 0 2px;
+  align-items: center;
+  flex-shrink: 0;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame41 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  padding: 0 0 2px;
+  align-items: center;
+  flex-shrink: 0;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame51 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  padding: 0 0 2px;
+  align-items: center;
+  flex-shrink: 0;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame61 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  padding: 0 0 2px;
+  align-items: center;
+  flex-shrink: 0;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth7-frame12 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame013 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame012 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame13 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame013 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame22 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame014 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame32 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame015 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame42 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 9999px 0 0 9999px;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame016 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+  background-color: rgba(17, 147, 211, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame52 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame017 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame62 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame018 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth7-frame22 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame014 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame019 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame14 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame020 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame23 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame021 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text22 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame33 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame022 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text23 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame43 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame023 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text24 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame53 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame024 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text25 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame63 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame025 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text26 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth7-frame3 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame015 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame026 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text27 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame15 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame027 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text28 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame24 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame028 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text29 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame34 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame029 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text30 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame44 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame030 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text31 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame54 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame031 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text32 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame64 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame032 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text33 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth7-frame4 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame016 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame033 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text34 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame16 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame034 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text35 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame25 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame035 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text36 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame35 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame036 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text37 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame45 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame037 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text38 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame55 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame038 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text39 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame65 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame039 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text40 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth7-frame5 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame017 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame040 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+}
+ 
+.interactivrhazardmapanddashboard-text41 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame17 {
+  width: 41px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 0 9999px 9999px 0;
+  flex-direction: column;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame041 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 24px;
+  justify-content: center;
+  background-color: rgba(17, 147, 211, 1);
+}
+ 
+.interactivrhazardmapanddashboard-text42 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth4-frame4 {
+  display: flex;
+  padding: 20px 16px 12px;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text43 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 22px;
+  align-self: stretch;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 28px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth4-frame5 {
+  display: flex;
+  padding: 0 16px;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame016 {
+  gap: 12px;
+  display: flex;
+  padding: 12px 0;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame017 {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(51, 84, 102, 1);
+  border-style: solid;
+  border-width: 2px;
+  border-radius: 4px;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame14 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text44 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 400;
+  line-height: 24px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame14 {
+  gap: 12px;
+  display: flex;
+  padding: 12px 0;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame018 {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(51, 84, 102, 1);
+  border-style: solid;
+  border-width: 2px;
+  border-radius: 4px;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame15 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text45 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 400;
+  line-height: 24px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame23 {
+  gap: 12px;
+  display: flex;
+  padding: 12px 0;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame019 {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(51, 84, 102, 1);
+  border-style: solid;
+  border-width: 2px;
+  border-radius: 4px;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame16 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text46 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 400;
+  line-height: 24px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth4-frame6 {
+  display: flex;
+  padding: 20px 16px 12px;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text47 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 22px;
+  align-self: stretch;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 28px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth4-frame7 {
+  gap: 16px;
+  display: flex;
+  padding: 16px;
+  flex-wrap: wrap;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame017 {
+  gap: 8px;
+  width: 288px;
+  display: flex;
+  padding: 24px;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(51, 84, 102, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 8px;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame020 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text48 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 16px;
+  align-self: stretch;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 24px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame17 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text49 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 24px;
+  align-self: stretch;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 30px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame15 {
+  gap: 8px;
+  width: 288px;
+  display: flex;
+  padding: 24px;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(51, 84, 102, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 8px;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame021 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text50 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 16px;
+  align-self: stretch;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 24px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame18 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text51 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 24px;
+  align-self: stretch;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 30px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth3-frame12 {
+  width: 908px;
+  display: flex;
+  overflow: hidden;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth4-frame04 {
+  gap: 12px;
+  display: flex;
+  padding: 16px;
+  flex-wrap: wrap;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  justify-content: space-between;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame018 {
+  width: 288px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text52 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 32px;
+  align-self: stretch;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 40px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth4-frame14 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame019 {
+  display: flex;
+  padding: 12px 16px;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame022 {
+  width: 876px;
+  height: 999px;
+  display: flex;
+  padding: 32px 32px 24px;
+  overflow: hidden;
+  position: relative;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  border-radius: 8px;
+  background-size: cover;
+  justify-content: space-between;
+  background-image: url("/tq_qsxcnrzgcx-asch-900w.png");
+}
+ 
+.interactivrhazardmapanddashboard-depth7-frame05 {
+  top: 201px;
+  left: 396px;
+  width: 812px;
+  display: flex;
+  position: absolute;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame018 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  border-radius: 8px;
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame042 {
+  display: flex;
+  padding: 0 0 0 16px;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 8px 0 0 8px;
+  justify-content: center;
+  background-color: rgba(25, 43, 51, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth10-frame01 {
+  width: 24px;
+  height: 24px;
+  flex-grow: 1;
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame11 {
+  display: flex;
+  padding: 8px 16px 8px 8px;
+  overflow: hidden;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 0 8px 8px 0;
+  background-color: rgba(25, 43, 51, 1);
+}
+ 
+.interactivrhazardmapanddashboard-text53 {
+  color: rgba(145, 183, 201, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 400;
+  line-height: 24px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-depth7-frame13 {
+  gap: 12px;
+  top: 1010px;
+  left: 396px;
+  width: 812px;
+  display: flex;
+  position: absolute;
+  flex-grow: 1;
+  align-items: flex-end;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame019 {
+  gap: 2px;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame043 {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.10000000149011612) ;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 8px 8px 0 0;
+  justify-content: center;
+  background-color: rgba(25, 43, 51, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth10-frame02 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame12 {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.10000000149011612) ;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 0 0 8px 8px;
+  justify-content: center;
+  background-color: rgba(25, 43, 51, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth10-frame03 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth8-frame18 {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.10000000149011612) ;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 8px;
+  justify-content: center;
+  background-color: rgba(25, 43, 51, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth9-frame044 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth4-frame22 {
+  display: flex;
+  padding: 0 20px 20px;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  justify-content: flex-end;
+}
+ 
+.interactivrhazardmapanddashboard-depth5-frame020 {
+  gap: 16px;
+  height: 56px;
+  display: flex;
+  padding: 0 24px 0 16px;
+  overflow: hidden;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 8px;
+  justify-content: center;
+  background-color: rgba(17, 147, 211, 1);
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame023 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-depth7-frame06 {
+  width: 24px;
+  height: 24px;
+  flex-grow: 1;
+}
+ 
+.interactivrhazardmapanddashboard-depth6-frame19 {
+  display: flex;
+  overflow: hidden;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.interactivrhazardmapanddashboard-text54 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Bold;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 24px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.interactivrhazardmapanddashboard-link {
+  display: contents;
+}
+ 
+.interactivrhazardmapanddashboard-container2 {
+  right: 50px;
+  border: 1px solid #ffffff5c;
+  bottom: 30px;
+  display: flex;
+  z-index: 22;
+  position: fixed;
+  box-shadow: 5px 5px 10px 0px rgba(31, 31, 31, 0.4);
+  min-height: auto;
+  align-items: center;
+  padding-top: 8px;
+  padding-left: 12px;
+  border-radius: 8px;
+  padding-right: 12px;
+  padding-bottom: 8px;
+  backdrop-filter: blur(6px);
+  background-color: rgba(41, 41, 41, 0.41);
+}
+ 
+.interactivrhazardmapanddashboard-icon1 {
+  width: 24px;
+  margin-right: 4px;
+}
+ 
+.interactivrhazardmapanddashboard-text55 {
+  color: white;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+}

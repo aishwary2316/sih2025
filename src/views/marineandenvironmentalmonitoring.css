@@ -1,0 +1,934 @@
+.marineandenvironmentalmonitoring-container1 {
+  width: 100%;
+  display: flex;
+  overflow: auto;
+  min-height: 100vh;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-marineandenvironmentalmonitoring {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.marineandenvironmentalmonitoring-depth0-frame0 {
+  display: flex;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+  background-color: rgba(17, 28, 33, 1);
+}
+ 
+.marineandenvironmentalmonitoring-depth1-frame0 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth2-frame0 {
+  display: flex;
+  padding: 12px 40px;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+  border-color: rgba(229, 232, 234, 1);
+  border-style: solid;
+  border-width: 0 0 1px;
+  justify-content: space-between;
+}
+ 
+.marineandenvironmentalmonitoring-depth3-frame01 {
+  gap: 32px;
+  display: flex;
+  align-items: center;
+}
+ 
+.marineandenvironmentalmonitoring-depth4-frame01 {
+  gap: 16px;
+  display: flex;
+  align-items: center;
+}
+ 
+.marineandenvironmentalmonitoring-depth5-frame010 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth5-frame11 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-text10 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 18px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 23px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.marineandenvironmentalmonitoring-depth4-frame11 {
+  gap: 36px;
+  display: flex;
+  align-items: center;
+}
+ 
+.marineandenvironmentalmonitoring-depth5-frame011 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-text11 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.marineandenvironmentalmonitoring-depth5-frame12 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-text12 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.marineandenvironmentalmonitoring-depth5-frame2 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-text13 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.marineandenvironmentalmonitoring-depth5-frame3 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-text14 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 500;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.marineandenvironmentalmonitoring-depth3-frame11 {
+  gap: 32px;
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  justify-content: flex-end;
+}
+ 
+.marineandenvironmentalmonitoring-depth4-frame02 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth5-frame012 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  border-radius: 8px;
+}
+ 
+.marineandenvironmentalmonitoring-depth6-frame010 {
+  display: flex;
+  padding: 0 0 0 16px;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 8px 0 0 8px;
+  justify-content: center;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.marineandenvironmentalmonitoring-depth7-frame01 {
+  width: 24px;
+  height: 24px;
+  flex-grow: 1;
+}
+ 
+.marineandenvironmentalmonitoring-depth6-frame11 {
+  display: flex;
+  padding: 8px 16px 8px 8px;
+  overflow: hidden;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 0 8px 8px 0;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.marineandenvironmentalmonitoring-text15 {
+  color: rgba(145, 183, 201, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 400;
+  line-height: 24px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.marineandenvironmentalmonitoring-depth4-frame12 {
+  gap: 8px;
+  height: 40px;
+  display: flex;
+  padding: 0 10px;
+  overflow: hidden;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 8px;
+  justify-content: center;
+  background-color: rgba(35, 61, 71, 1);
+}
+ 
+.marineandenvironmentalmonitoring-depth5-frame013 {
+  width: 20px;
+  display: flex;
+  flex-grow: 1;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth6-frame011 {
+  width: 20px;
+  height: 20px;
+  flex-grow: 1;
+  align-self: stretch;
+}
+ 
+.marineandenvironmentalmonitoring-depth4-frame21 {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 20px;
+  background-size: cover;
+  background-image: url("/tq_8_e1simkm0-ix99-200h.png");
+}
+ 
+.marineandenvironmentalmonitoring-depth2-frame1 {
+  gap: 4px;
+  display: flex;
+  padding: 20px 24px;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  justify-content: center;
+}
+ 
+.marineandenvironmentalmonitoring-depth3-frame02 {
+  width: 320px;
+  height: 1055px;
+  display: flex;
+  overflow: hidden;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth4-frame03 {
+  display: flex;
+  padding: 20px 16px 12px;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-text16 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 22px;
+  align-self: stretch;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 28px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.marineandenvironmentalmonitoring-depth4-frame13 {
+  gap: 16px;
+  display: flex;
+  padding: 12px 16px;
+  flex-wrap: wrap;
+  align-self: stretch;
+  align-items: flex-end;
+  flex-shrink: 0;
+}
+ 
+.marineandenvironmentalmonitoring-depth5-frame014 {
+  width: 288px;
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth6-frame012 {
+  width: 288px;
+  height: 32px;
+  align-self: stretch;
+}
+ 
+.marineandenvironmentalmonitoring-depth4-frame22 {
+  gap: 16px;
+  display: flex;
+  padding: 12px 16px;
+  flex-wrap: wrap;
+  align-self: stretch;
+  align-items: flex-end;
+  flex-shrink: 0;
+}
+ 
+.marineandenvironmentalmonitoring-depth5-frame015 {
+  width: 288px;
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth6-frame013 {
+  width: 288px;
+  height: 32px;
+  align-self: stretch;
+}
+ 
+.marineandenvironmentalmonitoring-depth4-frame31 {
+  gap: 16px;
+  display: flex;
+  padding: 12px 16px;
+  flex-wrap: wrap;
+  align-self: stretch;
+  align-items: flex-end;
+  flex-shrink: 0;
+}
+ 
+.marineandenvironmentalmonitoring-depth5-frame016 {
+  width: 288px;
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth6-frame014 {
+  width: 288px;
+  height: 32px;
+  align-self: stretch;
+}
+ 
+.marineandenvironmentalmonitoring-depth4-frame41 {
+  display: flex;
+  padding: 12px 16px;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.marineandenvironmentalmonitoring-depth5-frame017 {
+  height: 40px;
+  display: flex;
+  padding: 0 16px;
+  overflow: hidden;
+  flex-grow: 1;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 8px;
+  justify-content: center;
+  background-color: rgba(17, 147, 211, 1);
+}
+ 
+.marineandenvironmentalmonitoring-depth6-frame015 {
+  display: flex;
+  overflow: hidden;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-text17 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Bold;
+  text-align: center;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.marineandenvironmentalmonitoring-depth3-frame12 {
+  width: 908px;
+  display: flex;
+  overflow: hidden;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth4-frame04 {
+  gap: 12px;
+  display: flex;
+  padding: 16px;
+  flex-wrap: wrap;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  justify-content: space-between;
+}
+ 
+.marineandenvironmentalmonitoring-depth5-frame018 {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-text18 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 32px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 40px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.marineandenvironmentalmonitoring-depth4-frame14 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth5-frame019 {
+  display: flex;
+  padding: 12px 16px;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth6-frame016 {
+  width: 876px;
+  height: 320px;
+  display: flex;
+  padding: 32px 32px 24px;
+  overflow: hidden;
+  position: relative;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  border-radius: 8px;
+  background-size: cover;
+  justify-content: space-between;
+  background-image: url("/tq_7aqk0lvxyq-i069-400h.png");
+}
+ 
+.marineandenvironmentalmonitoring-depth7-frame02 {
+  top: 201px;
+  left: 396px;
+  width: 812px;
+  display: flex;
+  position: absolute;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth8-frame01 {
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  border-radius: 8px;
+}
+ 
+.marineandenvironmentalmonitoring-depth9-frame01 {
+  display: flex;
+  padding: 0 0 0 16px;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 8px 0 0 8px;
+  justify-content: center;
+  background-color: rgba(25, 43, 51, 1);
+}
+ 
+.marineandenvironmentalmonitoring-depth10-frame01 {
+  width: 24px;
+  height: 24px;
+  flex-grow: 1;
+}
+ 
+.marineandenvironmentalmonitoring-depth9-frame11 {
+  display: flex;
+  padding: 8px 16px 8px 8px;
+  overflow: hidden;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: center;
+  border-radius: 0 8px 8px 0;
+  background-color: rgba(25, 43, 51, 1);
+}
+ 
+.marineandenvironmentalmonitoring-depth7-frame11 {
+  gap: 12px;
+  top: 331px;
+  left: 396px;
+  width: 812px;
+  display: flex;
+  position: absolute;
+  flex-grow: 1;
+  align-items: flex-end;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth8-frame02 {
+  gap: 2px;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth9-frame02 {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.10000000149011612) ;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 8px 8px 0 0;
+  justify-content: center;
+  background-color: rgba(25, 43, 51, 1);
+}
+ 
+.marineandenvironmentalmonitoring-depth10-frame02 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth9-frame12 {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.10000000149011612) ;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 0 0 8px 8px;
+  justify-content: center;
+  background-color: rgba(25, 43, 51, 1);
+}
+ 
+.marineandenvironmentalmonitoring-depth10-frame03 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth8-frame1 {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.10000000149011612) ;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 8px;
+  justify-content: center;
+  background-color: rgba(25, 43, 51, 1);
+}
+ 
+.marineandenvironmentalmonitoring-depth9-frame03 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth4-frame23 {
+  display: flex;
+  padding: 20px 16px 12px;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-text19 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 22px;
+  align-self: stretch;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 28px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.marineandenvironmentalmonitoring-depth4-frame32 {
+  display: flex;
+  padding: 16px;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth5-frame020 {
+  gap: 16px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 8px;
+  justify-content: space-between;
+}
+ 
+.marineandenvironmentalmonitoring-depth6-frame017 {
+  gap: 4px;
+  width: 573px;
+  height: 161px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth7-frame03 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-text20 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 16px;
+  align-self: stretch;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 20px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.marineandenvironmentalmonitoring-depth7-frame12 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-text21 {
+  color: rgba(145, 183, 201, 1);
+  height: auto;
+  font-size: 14px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 400;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.marineandenvironmentalmonitoring-depth6-frame12 {
+  width: 303px;
+  height: 161px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background-size: cover;
+  background-image: url("/tq__lbvkvtnef-yddj-400w.png");
+}
+ 
+.marineandenvironmentalmonitoring-depth4-frame42 {
+  display: flex;
+  padding: 16px;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth5-frame021 {
+  gap: 16px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 8px;
+  justify-content: space-between;
+}
+ 
+.marineandenvironmentalmonitoring-depth6-frame018 {
+  gap: 4px;
+  width: 573px;
+  height: 161px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth7-frame04 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-text22 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 16px;
+  align-self: stretch;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 20px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.marineandenvironmentalmonitoring-depth7-frame13 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-text23 {
+  color: rgba(145, 183, 201, 1);
+  height: auto;
+  font-size: 14px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 400;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.marineandenvironmentalmonitoring-depth6-frame13 {
+  width: 303px;
+  height: 161px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background-size: cover;
+  background-image: url("/tq_mp7s1nstcf-npgz-400w.png");
+}
+ 
+.marineandenvironmentalmonitoring-depth4-frame5 {
+  display: flex;
+  padding: 16px;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth5-frame022 {
+  gap: 16px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 8px;
+  justify-content: space-between;
+}
+ 
+.marineandenvironmentalmonitoring-depth6-frame019 {
+  gap: 4px;
+  width: 573px;
+  height: 161px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-depth7-frame05 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-text24 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 16px;
+  align-self: stretch;
+  font-style: Bold;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 700;
+  line-height: 20px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.marineandenvironmentalmonitoring-depth7-frame14 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.marineandenvironmentalmonitoring-text25 {
+  color: rgba(145, 183, 201, 1);
+  height: auto;
+  font-size: 14px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Public Sans;
+  font-weight: 400;
+  line-height: 21px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.marineandenvironmentalmonitoring-depth6-frame14 {
+  width: 303px;
+  height: 161px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background-size: cover;
+  background-image: url("/tq_j8lcwadiyv-3qy-400w.png");
+}
+ 
+.marineandenvironmentalmonitoring-link {
+  display: contents;
+}
+ 
+.marineandenvironmentalmonitoring-container2 {
+  right: 50px;
+  border: 1px solid #ffffff5c;
+  bottom: 30px;
+  display: flex;
+  z-index: 22;
+  position: fixed;
+  box-shadow: 5px 5px 10px 0px rgba(31, 31, 31, 0.4);
+  min-height: auto;
+  align-items: center;
+  padding-top: 8px;
+  padding-left: 12px;
+  border-radius: 8px;
+  padding-right: 12px;
+  padding-bottom: 8px;
+  backdrop-filter: blur(6px);
+  background-color: rgba(41, 41, 41, 0.41);
+}
+ 
+.marineandenvironmentalmonitoring-icon1 {
+  width: 24px;
+  margin-right: 4px;
+}
+ 
+.marineandenvironmentalmonitoring-text26 {
+  color: white;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+}
